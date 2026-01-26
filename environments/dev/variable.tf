@@ -66,3 +66,14 @@ variable "vms" {
     })
   }))
 }
+
+variable "sql_server" {
+  description = "SQL Server configuration"
+  type        = map(object({
+    name                         = string
+    rg_name                      = string
+    location                     = string
+    version                      = string
+    minimum_tls_version          = string
+  }))
+}

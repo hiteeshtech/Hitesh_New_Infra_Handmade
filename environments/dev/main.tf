@@ -26,3 +26,10 @@ module "vm" {
   vms        = var.vms
   depends_on = [module.resource_group, module.vnet, module.public_ip, module.key_vault]
 }
+
+module "sql_server" {
+  source       = "../../modules/azurerm_sql_server"
+  sql_server   = var.sql_server
+  depends_on   = [module.resource_group, module.key_vault]
+  key_vault_id = module.key_vault.key_vault_ids["kv1"]
+}

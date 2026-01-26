@@ -98,3 +98,15 @@ vms = {
     }
   }
 }
+
+sql_server = {
+  sql1 = {
+    name = "rachitasqlserver"
+    rg_name                      = "rachitargdev"
+    location                     = "centralindia"
+    version                      = "12.0"
+    minimum_tls_version          = "1.2"
+  }
+}
+  
+  
