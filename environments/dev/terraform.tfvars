@@ -101,12 +101,21 @@ vms = {
 
 sql_server = {
   sql1 = {
-    name = "rachitasqlserver"
-    rg_name                      = "rachitargdev"
-    location                     = "centralindia"
-    version                      = "12.0"
-    minimum_tls_version          = "1.2"
+    name                = "rachitasqlserver"
+    rg_name             = "rachitargdev"
+    location            = "centralindia"
+    version             = "12.0"
+    minimum_tls_version = "1.2"
   }
 }
-  
-  
+
+sql_database = {
+  sqld = {
+    name         = "rachitasqldb"
+    collation    = "SQL_Latin1_General_CP1_CI_AS"
+    license_type = "LicenseIncluded"
+    max_size_gb  = 100
+    sku_name     = "S2"
+    enclave_type = "VBS"
+  }
+}

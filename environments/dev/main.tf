@@ -33,3 +33,10 @@ module "sql_server" {
   depends_on   = [module.resource_group, module.key_vault]
   key_vault_id = module.key_vault.key_vault_ids["kv1"]
 }
+
+module "sql_database" {
+  source        = "../../modules/azurerm_sql_database"
+  sql_database  = var.sql_database
+  depends_on    = [module.sql_server]
+  sql_server_id = module.sql_server.sql_server_ids["sql1"]
+}
