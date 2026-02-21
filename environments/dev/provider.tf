@@ -7,14 +7,14 @@ terraform {
   }
 
   backend "azurerm" {
-    resource_group_name  = "rgworkload"
-    storage_account_name = "storageworkload"
-    container_name       = "containerworkload"
+    resource_group_name  = "rgbackend"
+    storage_account_name = "stgbackend1"
+    container_name       = "containerbackend"
     key                  = "terraform.tfstate"
   }
 }
 
 provider "azurerm" {
   features {}
-  subscription_id = "c2ff8f87-8df5-4110-b5da-f0db4e0f3a27"
+  subscription_id = "57f45f6e-57b0-4116-b6e6-2366c1e0a95e"
 }
