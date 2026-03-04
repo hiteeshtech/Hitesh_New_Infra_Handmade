@@ -51,7 +51,7 @@ public_ip = {
 
 key_vault = {
   kv1 = {
-    name     = "rachitadevkv"
+    name     = "rachitakvdev"
     location = "centralindia"
     rg_name  = "rachitargdev"
   }
@@ -67,7 +67,7 @@ vms = {
     vnet_rg_name               = "rachitargdev"
     subnet_name                = "rachitasubnet1"
     public_ip_name             = "rachitapip1"
-    key_vault_id               = "/subscriptions/.../resourceGroups/.../providers/Microsoft.KeyVault/vaults/rachitadevkv"
+    key_vault_id               = "/subscriptions/57f45f6e-57b0-4116-b6e6-2366c1e0a95e/resourceGroups/rachitargdev/providers/Microsoft.KeyVault/vaults/rachitakvdev"
     admin_username_secret_name = "vm-admin-username"
     admin_password_secret_name = "vm-admin-password"
     source_image_reference = {
@@ -87,7 +87,7 @@ vms = {
     vnet_rg_name               = "rachitargdev"
     subnet_name                = "rachitasubnet2"
     public_ip_name             = "rachitapip2"
-    key_vault_id               = "/subscriptions/.../resourceGroups/.../providers/Microsoft.KeyVault/vaults/rachitadevkv"
+    key_vault_id               = "/subscriptions/57f45f6e-57b0-4116-b6e6-2366c1e0a95e/resourceGroups/rachitargdev/providers/Microsoft.KeyVault/vaults/rachitakvdev"
     admin_username_secret_name = "vm-admin-username"
     admin_password_secret_name = "vm-admin-password"
     source_image_reference = {
